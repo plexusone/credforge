@@ -9,6 +9,37 @@
   ],
   "releases": [
     {
+      "version": "v0.12.0",
+      "date": "2026-11-28",
+      "highlights": [
+        {
+          "description": "Package catalog fills in what a service decides about the credentials it issues, so a registry built in Go sets only its deployment's part; Resend is the first entry"
+        }
+      ],
+      "added": [
+        {
+          "description": "catalog.ResendKey: a Resend API key with sending access to one domain, with its kind, issuer, steps, entitlement, exposure and revocation, and default description, sensitivity and rotation",
+          "commit": "48f2faf"
+        },
+        {
+          "description": "catalog.ResendDomain: the verified sending domain the keys send from, with its DKIM, SPF and DMARC steps",
+          "commit": "48f2faf"
+        }
+      ],
+      "dependencies": [
+        {
+          "description": "systemspec-credential v0.5.0, for credspec.IssuerResend",
+          "commit": "ef3e194"
+        }
+      ],
+      "documentation": [
+        {
+          "description": "The README shows the catalog, and the roadmap adds the issuer catalog phase with Google sign-in and Stripe entries planned",
+          "commit": "35e5786"
+        }
+      ]
+    },
+    {
       "version": "v0.11.1",
       "date": "2026-11-25",
       "highlights": [
