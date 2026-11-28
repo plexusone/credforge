@@ -47,3 +47,14 @@ Released in v0.1.0.
 |---|---|---|
 | RMI-CREDFORGE-014 | App credential manifests: an app declares the credentials it reads, checked against the registry | planned |
 | RMI-CREDFORGE-015 | Connection credentials: a connections library reports its stored credentials' metadata as observations | planned |
+
+## Phase 5: Issuer catalog
+
+What a service decides about the credentials it issues, so a registry
+built in Go fills in only its deployment's part.
+
+| ID | Item | Status |
+|---|---|---|
+| RMI-CREDFORGE-023 | `catalog`: a Resend sending key and its sending domain | done |
+| RMI-CREDFORGE-024 | A Google OAuth sign-in client and the consent screen it is made under | planned |
+| RMI-CREDFORGE-025 | A Stripe restricted key, its webhook signing secret and the webhook endpoint | planned |

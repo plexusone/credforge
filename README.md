@@ -303,6 +303,24 @@ rep := credforge.Compare(reg, log, scopes, observations, references, credforge.O
 events, err := credforge.Record(reg, log, rep, credforge.DefaultGrace)
 ```
 
+Package `catalog` fills in what a service decides about the credentials it
+issues: the kind, the issuer and its console, how one is made, what it may
+do, what a stolen one exposes and how it is revoked. The registry sets
+only its deployment's part, such as the ID, stores and consumers:
+
+```go
+domain := catalog.ResendDomain{Account: "example", Domain: "mail.example.com"}.
+    Prerequisite(credspec.Prerequisite{ID: "example-app/resend-sending-domain", System: "example-app"})
+
+key := catalog.ResendKey{Account: "example", Domain: "mail.example.com", Name: "example-prod-mail"}.
+    Credential(credspec.Credential{
+        ID: "example-app/prod/SMTP_PASSWORD", Name: "SMTP_PASSWORD", System: "example-app",
+        Stores:    stores,    // where the deployment keeps it
+        Consumers: consumers, // what reads it
+        Requires:  []string{domain.ID},
+    })
+```
+
 ## Documentation
 
 - [Getting started](docs/getting-started.md)
