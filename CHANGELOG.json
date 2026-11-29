@@ -9,6 +9,19 @@
   ],
   "releases": [
     {
+      "version": "v0.13.0",
+      "date": "2026-11-29",
+      "highlights": [
+        { "description": "Slack in the issuer catalog: `catalog.SlackWebhook` describes an incoming webhook, such as the one an alert posts to" }
+      ],
+      "added": [
+        { "description": "`catalog.SlackWebhook` sets an incoming webhook's kind, issuer and console, the steps that make it, its entitlement, what a leaked URL exposes and how to remove it, with medium sensitivity and an on-demand rotation by default; `SlackAppsConsole` names the apps console" }
+      ],
+      "dependencies": [
+        { "description": "Require `github.com/plexusone/systemspec-credential` v0.6.0 for `credspec.IssuerSlack`" }
+      ]
+    },
+    {
       "version": "v0.12.0",
       "date": "2026-11-28",
       "highlights": [
