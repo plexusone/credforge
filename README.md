@@ -321,6 +321,11 @@ key := catalog.ResendKey{Account: "example", Domain: "mail.example.com", Name: "
     })
 ```
 
+| Entry | Describes |
+|---|---|
+| `ResendKey`, `ResendDomain` | A Resend API key with sending access to one domain, and the verified sending domain |
+| `SlackWebhook` | A Slack incoming webhook that posts to one channel, such as an alerts channel |
+
 ## Documentation
 
 - [Getting started](docs/getting-started.md)

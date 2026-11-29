@@ -58,3 +58,4 @@ built in Go fills in only its deployment's part.
 | RMI-CREDFORGE-023 | `catalog`: a Resend sending key and its sending domain | done |
 | RMI-CREDFORGE-024 | A Google OAuth sign-in client and the consent screen it is made under | planned |
 | RMI-CREDFORGE-025 | A Stripe restricted key, its webhook signing secret and the webhook endpoint | planned |
+| RMI-CREDFORGE-026 | A Slack incoming webhook that posts to one channel | done |
